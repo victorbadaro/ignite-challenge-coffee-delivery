@@ -1,8 +1,6 @@
-import { Button } from '../button';
-
-import { HeaderContainer } from './styles';
-
 import logoImg from '../../assets/logo.svg';
+import { Button } from '../button';
+import { HeaderContainer } from './styles';
 
 export function Header() {
 	return (
