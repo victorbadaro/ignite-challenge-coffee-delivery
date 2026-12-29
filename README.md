@@ -27,14 +27,17 @@ This project was developed during Rocketseat's Ignite course.
 ### Installation
 
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/victorbadaro/ignite-challenge-coffee-delivery.git
    ```
 2. Navigate to the project directory:
+
    ```bash
    cd ignite-challenge-coffee-delivery
    ```
 3. Install dependencies:
+
    ```bash
    pnpm install
    ```
@@ -52,21 +55,25 @@ The application will be available at `http://localhost:5173`.
 ### Available Scripts
 
 - **dev**: Starts the development server with hot reload
+
   ```bash
   pnpm run dev
   ```
 
 - **build**: Generates the production version of the project (compiles TypeScript and runs Vite build)
+
   ```bash
   pnpm run build
   ```
 
 - **lint**: Checks the code using ESLint to find quality and style issues
+
   ```bash
   pnpm run lint
   ```
 
 - **preview**: Locally previews the production build
+
   ```bash
   pnpm run preview
   ```
