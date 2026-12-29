@@ -66,10 +66,40 @@ A aplicação estará disponível em `http://localhost:5173`.
   pnpm run build
   ```
 
-- **lint**: Verifica o código utilizando ESLint para encontrar problemas de qualidade e estilo
+- **lint**: Verifica o código utilizando Biome para encontrar problemas de qualidade e estilo
 
   ```bash
   pnpm run lint
+  ```
+
+- **lint:write**: Verifica o código utilizando Biome e aplica correções seguras de lint
+
+  ```bash
+  pnpm run lint:write
+  ```
+
+- **format**: Verifica a formatação do código utilizando Biome
+
+  ```bash
+  pnpm run format
+  ```
+
+- **format:write**: Formata o código utilizando Biome
+
+  ```bash
+  pnpm run format:write
+  ```
+
+- **check**: Executa as verificações de lint e formatação do Biome em conjunto
+
+  ```bash
+  pnpm run check
+  ```
+
+- **check:write**: Executa as verificações de lint e formatação do Biome e aplica correções seguras
+
+  ```bash
+  pnpm run check:write
   ```
 
 - **preview**: Visualiza localmente a versão de produção gerada pelo build
